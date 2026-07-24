@@ -117,7 +117,7 @@ pipeline {
 
                     curl -f http://localhost:5000
 
-                    curl -f http://localhost:8080
+                    curl -f http://localhost:1111
                 '''
             }
         }
