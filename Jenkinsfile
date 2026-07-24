@@ -94,7 +94,7 @@ pipeline {
                     docker run -d \
                     --name backend \
                     -p 5000:5000 \
-                    $BACKEND_IMAGE]
+                    $BACKEND_IMAGE
                 '''
             }
         }
