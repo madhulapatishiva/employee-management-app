@@ -104,7 +104,7 @@ pipeline {
                 sh '''
                     docker run -d \
                     --name frontend \
-                    -p 8080:80 \
+                    -p 1111:80 \
                     $FRONTEND_IMAGE
                 '''
             }
