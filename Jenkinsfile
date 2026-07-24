@@ -3,9 +3,8 @@ pipeline {
 
     environment {
         DOCKER_HUB = "madhulapatishiva"
-
-        FRONTEND_IMAGE = "${DOCKER_HUB}/employee-frontend:v1"
-        BACKEND_IMAGE  = "${DOCKER_HUB}/employee-backend:v2"
+        BACKEND_IMAGE = "${DOCKER_HUB}/employee-backend:${BUILD_NUMBER}"
+        FRONTEND_IMAGE = "${DOCKER_HUB}/employee-frontend:${BUILD_NUMBER}"
     }
 
     stages {
@@ -94,7 +93,7 @@ pipeline {
                     docker run -d \
                     --name backend \
                     -p 5000:5000 \
-                    $BACKEND_IMAGE
+                    $BACKEND_IMAGE]
                 '''
             }
         }
