@@ -3,8 +3,8 @@ pipeline {
 
     environment {
         DOCKER_HUB = "madhulapatishiva"
-        BACKEND_IMAGE = "${DOCKER_HUB}/employee-backend:${BUILD_NUMBER}"
-        FRONTEND_IMAGE = "${DOCKER_HUB}/employee-frontend:${BUILD_NUMBER}"
+        BACKEND_IMAGE = "${DOCKER_HUB}/employee-backend:v2"
+        FRONTEND_IMAGE = "${DOCKER_HUB}/employee-frontend:v1"
     }
 
     stages {
